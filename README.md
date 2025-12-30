@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi I'm Hossein 👋
+Backend Developer working with C# and .NET, focused on writing clean, maintainable, and well-structured code.
 
 <!--
 **hosseinkhani-dev/hosseinkhani-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
